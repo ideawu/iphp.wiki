@@ -1,6 +1,6 @@
 # URL 的生成
 
-iphp 的 URL 路由机制是基于非常简单的 `Controller#action` 模式的, 对于一个 URL, 由于要找出由哪一个 Controller 类的子类的实例来负责处理, 接着要找到这个 Controller 的某一个公有的函数进行处理. 既然 URL 的路由机制是这样, 那么 URL 的生成也要依据这个机制.
+iphp 的 URL 路由机制是基于非常简单的 `Controller#action` 模式的, 对于一个 URL, 首先要找出由哪一个 Controller 类的子类的实例来负责处理, 接着要找到这个 Controller 的某一个公有的函数进行处理. 既然 URL 的路由机制是这样, 那么 URL 的生成也要依据这个机制.
 
 ## 基本 URL 函数 - _url()
 
