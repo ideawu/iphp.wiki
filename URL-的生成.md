@@ -13,10 +13,10 @@ iphp 的 URL 路由机制是基于非常简单的 `Controller#action` 模式的,
 下面是示例:
 
 调用 | 结果
--- | --
-_url('about/jobs') | http://localhost/iphp/about/jobs
-_url('news') | http://localhost/iphp/news
-_url('') | http://localhost/iphp/
+| -- | -- |
+| _url('about/jobs') | http://localhost/iphp/about/jobs |
+| _url('news') | http://localhost/iphp/news |
+| _url('') | http://localhost/iphp/ |
 
 ## 常用 URL 函数 - 增删改查 URL 的生成
 
@@ -53,4 +53,3 @@ iphp 提供了一些方便的函数, 用于生成增删改查(CRUD)的 URL.
 	_action('search');
 
 如果你的相对路径是 `a/b/c/d` 这样的, 使用 `_action()` 方法就非常方便了.
-
