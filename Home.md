@@ -1,1 +1,1 @@
-Welcome to the iphp wiki!
+### 请看右侧的文章列表.
